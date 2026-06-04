@@ -5,6 +5,33 @@
 
 ---
 
+## English
+
+CloudVideoSlimer ("the App") respects your privacy and handles your information as described below.
+
+### 1. Information We Collect
+The App does **not collect** any personal information.
+- No account registration is required.
+- We do not request any personal data such as name, email, or phone number.
+
+### 2. Photo and Video Access
+The App accesses your device's photo library solely to provide video compression.
+- Selected videos are processed **only on your device.**
+- No videos or any data are transmitted to external servers.
+- Compressed videos are saved to your device's photo library.
+
+### 3. Data Storage
+All processing happens locally on your device. The developer has no access to any of your data.
+
+### 4. Third Parties
+The App does not share or provide any data to third parties.
+
+### 5. Contact
+For any questions about this Privacy Policy, please contact:
+Email: hansnam278@gmail.com
+
+---
+
 ## 한국어
 
 CloudVideoSlimer(이하 "본 앱")는 사용자의 개인정보를 소중히 여기며, 아래와 같이 개인정보를 처리합니다.
@@ -31,28 +58,3 @@ CloudVideoSlimer(이하 "본 앱")는 사용자의 개인정보를 소중히 여
 이메일: hansnam278@gmail.com
 
 ---
-
-## English
-
-CloudVideoSlimer ("the App") respects your privacy and handles your information as described below.
-
-### 1. Information We Collect
-The App does **not collect** any personal information.
-- No account registration is required.
-- We do not request any personal data such as name, email, or phone number.
-
-### 2. Photo and Video Access
-The App accesses your device's photo library solely to provide video compression.
-- Selected videos are processed **only on your device.**
-- No videos or any data are transmitted to external servers.
-- Compressed videos are saved to your device's photo library.
-
-### 3. Data Storage
-All processing happens locally on your device. The developer has no access to any of your data.
-
-### 4. Third Parties
-The App does not share or provide any data to third parties.
-
-### 5. Contact
-For any questions about this Privacy Policy, please contact:
-Email: hansnam278@gmail.com
